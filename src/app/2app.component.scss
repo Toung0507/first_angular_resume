@@ -1,0 +1,43 @@
+.sq {
+  background-color: #fff;
+  height: 50px;
+}
+
+.profileWrapper {
+  position: relative;
+  background-color: #fff;
+  clip-path: circle(110% at 50% 0%);
+  padding-left: 40px;
+  padding-bottom: 80px;
+  border: 1px solid red;
+
+  .profile {
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    box-shadow: -15px -5px 0px rgb(116, 194, 233);
+    position: relative;
+  }
+
+  &::before {
+    content: "";
+    width: 100px;
+    height: 100px;
+    background-color: rgba(71, 137, 181, 0.653);
+    position: absolute;
+    border-radius: 50%;
+    right: 0%;
+    top: 50px;
+    z-index: 5;
+  }
+
+}
+
+.sidebar {
+  background-color: #B3E5FF;
+}
+
+.skill {
+  border: 1px solid red;
+}
